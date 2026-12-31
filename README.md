@@ -6,7 +6,7 @@ Unity 클라이언트 개발로 시작해 8년 넘게 개발해 왔고, 최근 2
 
 회사 프로젝트는 코드를 공개할 수 없어 맡은 일과 결과를 글과 그림으로 정리했습니다. 직접 볼 수 있는 코드는 개인 프로젝트 [버스 도착 알림](https://github.com/sangwoong-kim/bus-alarm)에 있습니다.
 
-**[포트폴리오](https://sangwoong-portfolio.pages.dev)** · [English](https://sangwoong-portfolio.pages.dev/en) · [링크드인](https://www.linkedin.com/in/sangwoong-kim-xr) · [이메일](mailto:dkan56@naver.com)
+**[포트폴리오](https://sangwoong-portfolio.pages.dev)** · [English](https://sangwoong-portfolio.pages.dev/en) · [링크드인](https://www.linkedin.com/in/sangwoong-kim) · [이메일](mailto:dkan56@naver.com)
 
 ## 핵심 역량
 
