@@ -4,7 +4,7 @@
 
 Unity 클라이언트 개발로 시작해 8년 넘게 개발해 왔고, 최근 2년은 백엔드와 클라우드 인프라까지 직접 설계하고 구축했습니다.
 
-회사 프로젝트는 코드를 공개할 수 없어 맡은 일과 결과를 글과 그림으로 정리했습니다. 직접 볼 수 있는 코드는 개인 프로젝트 [버스 도착 알림](https://github.com/dkan56-hub/bus-alarm)에 있습니다.
+회사 프로젝트는 코드를 공개할 수 없어 맡은 일과 결과를 글과 그림으로 정리했습니다. 직접 볼 수 있는 코드는 개인 프로젝트 [버스 도착 알림](https://github.com/sangwoong-kim/bus-alarm)에 있습니다.
 
 **[포트폴리오](https://sangwoong-portfolio.pages.dev)** · [English](https://sangwoong-portfolio.pages.dev/en) · [링크드인](https://www.linkedin.com/in/sangwoong-kim-xr) · [이메일](mailto:dkan56@naver.com)
 
@@ -42,17 +42,17 @@ Unity 클라이언트 개발로 시작해 8년 넘게 개발해 왔고, 최근 2
 
 ## 개인 프로젝트: 버스 도착 알림
 
-매일 타는 버스의 도착을 텔레그램으로 알려 주는 서비스입니다. 구현은 AI에 맡기고, 설계·결정·검증·운영은 직접 했습니다. **[코드 보기](https://github.com/dkan56-hub/bus-alarm)**
+매일 타는 버스의 도착을 텔레그램으로 알려 주는 서비스입니다. 구현은 AI에 맡기고, 설계·결정·검증·운영은 직접 했습니다. **[코드 보기](https://github.com/sangwoong-kim/bus-alarm)**
 
 ![버스 도착 알림 구조](https://sangwoong-portfolio.pages.dev/assets/bus-alarm-concept.png)
 
 | 문제 | 정한 방법 | 코드 |
 | --- | --- | --- |
-| 버스 정보 API는 하루 호출 한도가 있음 | 같은 정류소 예약을 묶어 한 번만 조회 | [grouper.go](https://github.com/dkan56-hub/bus-alarm/blob/main/internal/engine/grouper.go) |
-| 알림 엔진이 여러 대면 같은 일을 두 번 할 수 있음 | 1분마다 한 대만 작업을 나눠 주도록 잠금 | [scheduler.go](https://github.com/dkan56-hub/bus-alarm/blob/main/internal/engine/scheduler.go) |
-| 같은 버스 알림이 두 번 갈 수 있음 | 예약·날짜·차량이 같으면 한 번만 발송 | [judge.go](https://github.com/dkan56-hub/bus-alarm/blob/main/internal/engine/judge.go) |
-| 텔레그램 발송이 실패할 수 있음 | 간격을 늘려 다시 보내고, 계속 실패하면 따로 모아 관리 화면에서 처리 | [sender.go](https://github.com/dkan56-hub/bus-alarm/blob/main/internal/engine/sender.go) |
-| 고친 내용이 운영 중인 알림을 멈출 수 있음 | 시험 서버에서 사용 시나리오를 통과한 버전만 운영에 배포 | [production.yml](https://github.com/dkan56-hub/bus-alarm/blob/main/.github/workflows/production.yml) |
+| 버스 정보 API는 하루 호출 한도가 있음 | 같은 정류소 예약을 묶어 한 번만 조회 | [grouper.go](https://github.com/sangwoong-kim/bus-alarm/blob/main/internal/engine/grouper.go) |
+| 알림 엔진이 여러 대면 같은 일을 두 번 할 수 있음 | 1분마다 한 대만 작업을 나눠 주도록 잠금 | [scheduler.go](https://github.com/sangwoong-kim/bus-alarm/blob/main/internal/engine/scheduler.go) |
+| 같은 버스 알림이 두 번 갈 수 있음 | 예약·날짜·차량이 같으면 한 번만 발송 | [judge.go](https://github.com/sangwoong-kim/bus-alarm/blob/main/internal/engine/judge.go) |
+| 텔레그램 발송이 실패할 수 있음 | 간격을 늘려 다시 보내고, 계속 실패하면 따로 모아 관리 화면에서 처리 | [sender.go](https://github.com/sangwoong-kim/bus-alarm/blob/main/internal/engine/sender.go) |
+| 고친 내용이 운영 중인 알림을 멈출 수 있음 | 시험 서버에서 사용 시나리오를 통과한 버전만 운영에 배포 | [production.yml](https://github.com/sangwoong-kim/bus-alarm/blob/main/.github/workflows/production.yml) |
 
 기술: Go, Redis Streams, PostgreSQL, React, TypeScript, Docker, GitHub Actions, AWS Lightsail
 
